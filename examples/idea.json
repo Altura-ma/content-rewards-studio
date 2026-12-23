@@ -1,0 +1,34 @@
+{
+  "platform": "TikTok",
+  "language": "en",
+  "source_rights": "owned",
+  "rights_attested": true,
+  "generated_video": true,
+  "generated_audio": false,
+  "duration": 12,
+  "provider": "flow",
+  "authorized_credits": 40,
+  "max_new_spend": 0,
+  "hook": "An everyday object, from idea to form",
+  "message": "Explore the fictional design concept",
+  "shots": [
+    {
+      "seconds": 4,
+      "visual": "A neutral geometric object on studio table",
+      "camera": "Macro push-in",
+      "narration": "It starts with one idea."
+    },
+    {
+      "seconds": 4,
+      "visual": "Same object rotating in soft light",
+      "camera": "Slow orbital movement",
+      "narration": "Shape follows function."
+    },
+    {
+      "seconds": 4,
+      "visual": "Same object in a minimal studio setting",
+      "camera": "Static full frame",
+      "narration": "See the finished concept."
+    }
+  ]
+}
