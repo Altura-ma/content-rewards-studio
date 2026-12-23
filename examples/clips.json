@@ -1,0 +1,19 @@
+{
+  "platform": "TikTok",
+  "language": "en",
+  "source_rights": "campaign_authorized",
+  "rights_attested": true,
+  "generated_video": false,
+  "generated_audio": false,
+  "duration": 12,
+  "clips": [
+    {
+      "input": "authorized-source.mp4",
+      "output": "out/clip01.mp4",
+      "start": 5,
+      "duration": 12,
+      "mode": "crop",
+      "size": 720
+    }
+  ]
+}
